@@ -1,3 +1,1 @@
-Welcome to the AziureFuncAppWebhook wiki!
-
- twice thanks
+Welcome to the AziureFuncAppWebhook wiki RAVI !
